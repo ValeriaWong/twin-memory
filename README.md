@@ -17,6 +17,22 @@ auditability**. Solo entrant: Allen Xiao.
    where the dog speaks human words; the Guardian blocks it, names the rule,
    shows the memories it consulted, and explains why in plain language.
 
+## Measured results (live Meko)
+
+Token use, same task and same quality check (the draft uses only retrieved
+memories; the dog does not speak human words). Estimate: ~4 chars/token
+(tiktoken not installed).
+
+- 2026-11-21, 3 runs: baseline (stuff full context) 415 tokens/run,
+  Meko retrieval 144 tokens/run, saving 65.3%.
+- 2026-12-03, 5 runs: baseline 457 tokens/run, Meko retrieval
+  164 tokens/run, saving 64.1%.
+
+Self-learning rescan (2026-12-03): the only weak topic is still the
+"thunder rainy day story" query, already covered by the S-07 bridge memory
+(added 2026-11-21). Re-verified: mid band, best score 0.5121, top hit S-07.
+No new bridge memory needed.
+
 ## Quick start (mock mode, no account, no key)
 
 ```bash
