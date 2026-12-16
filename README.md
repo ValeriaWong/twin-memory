@@ -8,6 +8,10 @@ auditability**. Solo entrant: Allen Xiao.
 > No video generation, no training, no GPU. The demo runs offline in mock
 > mode with zero keys; the live path talks to Meko over MCP.
 
+**Demo video:** [video/twin-memory-demo.mp4](video/twin-memory-demo.mp4)
+(1:57, recorded from a live Meko run). **Status:** submitted 2026-12-03,
+Published on HackerEarth (Challenge 7: Show Your Work).
+
 ## What it proves (in 30 seconds)
 
 1. **Agent A learns something, Agent B reuses it** — the Observer logs that
@@ -32,6 +36,14 @@ Self-learning rescan (2026-12-03): the only weak topic is still the
 "thunder rainy day story" query, already covered by the S-07 bridge memory
 (added 2026-11-21). Re-verified: mid band, best score 0.5121, top hit S-07.
 No new bridge memory needed.
+
+Knowledge base: 3 documents (identity summary, rule book, story bible) are
+uploaded to the `twin-memory` datapack and INDEXED, verified searchable via
+`knowledgebase_search` (2026-11-21). The datapack holds 8 memories
+(7 shared S-01..S-07 + 1 private P-01); private memory is never promoted
+automatically. Guardian decision traces are written back into the datapack
+as artifacts (`artifact_put`), so the audit trail lives in Meko, not only
+on local disk.
 
 ## Quick start (mock mode, no account, no key)
 
@@ -163,8 +175,9 @@ explicit decision and a new identity version.
 - No key, no private video, no real pet media in this repo. Sample data is
   synthetic text.
 
-## Submission checklist
+## Submission status
 
-See `SUBMISSION-CHECKLIST.md`. In short: Meko account/key (Allen),
-GitHub repo under ValeriaWong (Allen), demo video (<5 min, recorded from
-`demo-script.md`), then submit on HackerEarth before 2027-01-17 23:59 PT.
+Submitted 2026-12-03 and Published on HackerEarth (Challenge 7: Show Your
+Work), ahead of the 2027-01-17 23:59 PT deadline. Demo video recorded from
+a live Meko run; this repo is public. `SUBMISSION-CHECKLIST.md` keeps the
+original pre-submission checklist for reference.
